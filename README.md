@@ -24,7 +24,7 @@
 ## 🧑‍💻 About me
 
 - 🛡️ **Bug bounty**: 🏆 **Top 3 worldwide** on the BugPay leaderboard and [featured](https://www.linkedin.com/feed/update/urn:li:activity:7513642854724993024/) for one of the **critical** vulnerabilities I reported
-- 🐞 **1 CVE** in my name: [CVE-2026-127750](https://www.cve.org/CVERecord?id=CVE-2026-127750), a use-after-free in the FreeBSD kernel `kqueue` (advisory FreeBSD-SA-26:85.kqueue), with a [public PoC](https://github.com/protonnegativo/CVE-2026-127750)
+- 🐞 **1 CVE** in my name: **CVE-2026-127750**, a use-after-free in the FreeBSD kernel `kqueue`, credited in the official [FreeBSD-SA-26:85.kqueue](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:85.kqueue.asc) advisory, with a [public PoC](https://github.com/protonnegativo/CVE-2026-127750)
 - 🎤 **Speaker at 2 talks** ([slides](https://github.com/protonnegativo/palestras)):
   - **VESPASCon 2026**: [*Construindo um Harness de IA para Pentest e Bug Bounty*](https://github.com/protonnegativo/palestras/tree/main/vespascon-2026)
   - **BHack 2026** (BSDVillage): [*Vibe hacking não paga bounty*](https://github.com/protonnegativo/palestras/tree/main/bhack-2026)
@@ -92,7 +92,7 @@ Merged pull requests in projects I use.
 | [**Raijin**](https://github.com/protonnegativo/raijin) | 15 security tools built for AI agents. Each wraps an engine you already use (nuclei, httpx, ffuf, katana...) and returns a small, deduplicated, ranked JSON instead of thousands of lines (`raijin-scan`: 39× to 134× fewer tokens than nuclei's output). One MCP server exposes them all. MIT |
 | [**QuarkScan**](https://github.com/protonnegativo/QuarkScan) | Autonomous AI multi-agent pentest for test automation and vulnerability analysis. 🚧 Under active development |
 | [**Caramelo**](https://github.com/protonnegativo/caramelo) | Passive username OSINT: checks 5,000+ sites for public profiles and builds a dossier (name, bio, avatar, links). No API keys, no logins |
-| [**CVE-2026-127750**](https://github.com/protonnegativo/CVE-2026-127750) | Proof of concept for a use-after-free in the FreeBSD kernel `kqueue` reachable by an unprivileged local user (FreeBSD-SA-26:85.kqueue). Published after the coordinated fix |
+| [**CVE-2026-127750**](https://github.com/protonnegativo/CVE-2026-127750) | Proof of concept for a use-after-free in the FreeBSD kernel `kqueue` reachable by an unprivileged local user ([FreeBSD-SA-26:85.kqueue](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:85.kqueue.asc)). Published after the coordinated fix |
 | [**HackingLearning**](https://github.com/protonnegativo/HackingLearning) | Study notes and material about hacking |
 
 ## 🚀 Side projects
