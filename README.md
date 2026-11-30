@@ -23,7 +23,9 @@
 
 ## 🧑‍💻 About me
 
-- 🛡️ **Bug bounty**: 🏆 **Top 6 worldwide** on the BugPay leaderboard and [featured](https://www.linkedin.com/feed/update/urn:li:activity:7513642854724993024/) for one of the **critical** vulnerabilities I reported
+- 🛡️ **Bug bounty**: 🏆 **Top 3 worldwide** on the BugPay leaderboard and [featured](https://www.linkedin.com/feed/update/urn:li:activity:7513642854724993024/) for one of the **critical** vulnerabilities I reported
+- 🐞 **1 CVE** in my name
+- 🎤 **Speaker at 2 talks**, including [*Building an AI Harness for Pentest and Bug Bounty*](https://github.com/protonnegativo/palestras/tree/main/vespascon-2026) at VESPASCon 2026
 - 🤖 Building **AI-powered automated pentest** tools
 - 🌱 Always learning how systems work, so I can break them
 
