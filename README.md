@@ -24,7 +24,7 @@
 ## 🧑‍💻 About me
 
 - 🛡️ **Bug bounty**: 🏆 **Top 3 worldwide** on the BugPay leaderboard and [featured](https://www.linkedin.com/feed/update/urn:li:activity:7513642854724993024/) for one of the **critical** vulnerabilities I reported
-- 🐞 **CVE-2026-127750**: FreeBSD kernel use-after-free ([advisory](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:85.kqueue.asc) · [PoC](https://github.com/protonnegativo/CVE-2026-127750))
+- 🐞 **CVE-2026-127750**: FreeBSD kernel use-after-free ([fix commit](https://cgit.freebsd.org/src/commit/?id=ac7d692a4455) · [advisory](https://www.freebsd.org/security/advisories/FreeBSD-SA-26:85.kqueue.asc) · [PoC](https://github.com/protonnegativo/CVE-2026-127750))
 - 🎤 **Speaker**:
   - **VESPASCon 2026**: [*Building an AI Harness for Pentest and Bug Bounty*](https://github.com/protonnegativo/palestras/tree/main/vespascon-2026)
   - **BHack 2026** (BSDVillage): [*Vibe Hacking Doesn't Pay Bounty*](https://github.com/protonnegativo/palestras/tree/main/bhack-2026)
