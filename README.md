@@ -81,6 +81,7 @@ Merged pull requests in projects I use.
 | **NVIDIA** | 1 | [k8s-device-plugin#2127](https://github.com/NVIDIA/k8s-device-plugin/pull/2127) |
 | **prowler-cloud** | 1 | [prowler#13144](https://github.com/prowler-cloud/prowler/pull/13144) |
 | **rapid7** | 1 | [metasploit-framework#22049](https://github.com/rapid7/metasploit-framework/pull/22049) |
+| **Tesla** | 1 | [vehicle-command#534](https://github.com/teslamotors/vehicle-command/pull/534) |
 | **Truffle Security** | 1 | [trufflehog#5471](https://github.com/trufflesecurity/trufflehog/pull/5471) |
 <!-- contributions:end -->
 
