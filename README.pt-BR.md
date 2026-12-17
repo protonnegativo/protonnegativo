@@ -57,6 +57,7 @@ Pull requests mergeados em projetos que eu uso.
 | **Google** | 4 | [gonids#258](https://github.com/google/gonids/pull/258) · [go-tpm#451](https://github.com/google/go-tpm/pull/451) · [go-attestation#556](https://github.com/google/go-attestation/pull/556) · [osv-scalibr#2507](https://github.com/google/osv-scalibr/pull/2507) |
 | **Eglantine-Community** | 3 | [Eglantine#456](https://github.com/Eglantine-Community/Eglantine/pull/456) · [Eglantine#413](https://github.com/Eglantine-Community/Eglantine/pull/413) · [Eglantine#338](https://github.com/Eglantine-Community/Eglantine/pull/338) |
 | **Apple** | 2 | [pkl-go#277](https://github.com/apple/pkl-go/pull/277) · [password-manager-resources#1862](https://github.com/apple/password-manager-resources/pull/1862) |
+| **NVIDIA** | 2 | [k8s-device-plugin#2127](https://github.com/NVIDIA/k8s-device-plugin/pull/2127) · [nvidia-container-toolkit#2179](https://github.com/NVIDIA/nvidia-container-toolkit/pull/2179) |
 | **Amazon** | 1 | [cfn-lint#4940](https://github.com/aws-cloudformation/cfn-lint/pull/4940) |
 | **anchore** | 1 | [syft#5469](https://github.com/anchore/syft/pull/5469) |
 | **bettercap** | 1 | [bettercap#1310](https://github.com/bettercap/bettercap/pull/1310) |
@@ -74,7 +75,6 @@ Pull requests mergeados em projetos que eu uso.
 | **mitmproxy** | 1 | [mitmproxy#8512](https://github.com/mitmproxy/mitmproxy/pull/8512) |
 | **NSA** | 1 | [ghidra#10011](https://github.com/NationalSecurityAgency/ghidra/pull/10011) |
 | **NuvioMedia** | 1 | [NuvioTVSmart#1151](https://github.com/NuvioMedia/NuvioTVSmart/pull/1151) |
-| **NVIDIA** | 1 | [k8s-device-plugin#2127](https://github.com/NVIDIA/k8s-device-plugin/pull/2127) |
 | **prowler-cloud** | 1 | [prowler#13144](https://github.com/prowler-cloud/prowler/pull/13144) |
 | **rapid7** | 1 | [metasploit-framework#22049](https://github.com/rapid7/metasploit-framework/pull/22049) |
 | **Tesla** | 1 | [vehicle-command#534](https://github.com/teslamotors/vehicle-command/pull/534) |
