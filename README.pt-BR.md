@@ -57,6 +57,7 @@ Pull requests mergeados em projetos que eu uso.
 | **Google** | 4 | [gonids#258](https://github.com/google/gonids/pull/258) · [go-tpm#451](https://github.com/google/go-tpm/pull/451) · [go-attestation#556](https://github.com/google/go-attestation/pull/556) · [osv-scalibr#2507](https://github.com/google/osv-scalibr/pull/2507) |
 | **Eglantine-Community** | 3 | [Eglantine#456](https://github.com/Eglantine-Community/Eglantine/pull/456) · [Eglantine#413](https://github.com/Eglantine-Community/Eglantine/pull/413) · [Eglantine#338](https://github.com/Eglantine-Community/Eglantine/pull/338) |
 | **Apple** | 2 | [pkl-go#277](https://github.com/apple/pkl-go/pull/277) · [password-manager-resources#1862](https://github.com/apple/password-manager-resources/pull/1862) |
+| **Microsoft** | 2 | [kiota-python#832](https://github.com/microsoft/kiota-python/pull/832) · [msticpy#957](https://github.com/microsoft/msticpy/pull/957) |
 | **NVIDIA** | 2 | [k8s-device-plugin#2127](https://github.com/NVIDIA/k8s-device-plugin/pull/2127) · [nvidia-container-toolkit#2179](https://github.com/NVIDIA/nvidia-container-toolkit/pull/2179) |
 | **Amazon** | 1 | [cfn-lint#4940](https://github.com/aws-cloudformation/cfn-lint/pull/4940) |
 | **anchore** | 1 | [syft#5469](https://github.com/anchore/syft/pull/5469) |
@@ -71,7 +72,6 @@ Pull requests mergeados em projetos que eu uso.
 | **jadx** | 1 | [jadx#3030](https://github.com/skylot/jadx/pull/3030) |
 | **Kubescape** | 1 | [regolibrary#855](https://github.com/kubescape/regolibrary/pull/855) |
 | **Meta** | 1 | [ThreatExchange#2029](https://github.com/meta/ThreatExchange/pull/2029) |
-| **Microsoft** | 1 | [kiota-python#832](https://github.com/microsoft/kiota-python/pull/832) |
 | **mitmproxy** | 1 | [mitmproxy#8512](https://github.com/mitmproxy/mitmproxy/pull/8512) |
 | **NSA** | 1 | [ghidra#10011](https://github.com/NationalSecurityAgency/ghidra/pull/10011) |
 | **NuvioMedia** | 1 | [NuvioTVSmart#1151](https://github.com/NuvioMedia/NuvioTVSmart/pull/1151) |
